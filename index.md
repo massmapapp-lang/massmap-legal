@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: 14 July 2026**
+**Last updated: 14 September 2026**
 
 MassMap ("the app") is developed by Joseph Macedo (MassMapApp). This policy explains how the app handles your information. In short: MassMap keeps your data on your device and does not collect, transmit, or share it.
 
@@ -14,11 +14,17 @@ MassMap ("the app") is developed by Joseph Macedo (MassMapApp). This policy expl
 
 ## What data the app stores
 
-MassMap lets you record and view your own fitness information, including body weight weigh-ins, planned bulk/cut/maintenance phases, fasting records, and body measurements. This information is stored only on your device, in the app's local storage. We do not have a server, and we never receive a copy of it.
+MassMap lets you record and view your own fitness information: body weight weigh-ins, planned bulk/cut/maintenance phases, fasting records, body measurements, dated notes, and progress photos. This information is stored only on your device, in the app's local storage. We do not have a server, and we never receive a copy of it.
+
+The app makes no network connections at all. It does not look anything up online, does not contact any third-party service, and works entirely offline.
+
+## Progress photos and the camera
+
+If you add progress photos, the app can use your camera to take them or read them from your photo library. Photos are saved only on this device, with their location and other embedded metadata removed, and are never uploaded. They are not included in the app's own backup files; they leave your device only if you share one yourself. Camera access is used for progress photos and nothing else.
 
 ## Health data
 
-On Android, MassMap can read weight records from Health Connect. On iOS, it can read weight records from Apple Health. This access is read-only and optional — the app never writes to, changes, or deletes data in Health Connect or Apple Health. Any weight data imported this way is stored only on your device and is never transmitted anywhere. You can grant or revoke this permission at any time in your device's settings.
+On Android, MassMap can read weight records from Health Connect. On iOS, it can read weight records from Apple Health. This access is optional. Reading is one-way: imported weights are stored only on your device and are never transmitted anywhere. On iOS you can also choose to turn on weight sync, which writes the weigh-ins you log in MassMap to Apple Health; the app only ever updates or deletes the entries it wrote itself, and never touches other Health data. The app reads no other Health data. You can grant or revoke these permissions at any time in your device's settings.
 
 ## Data we collect
 
